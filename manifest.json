@@ -1,22 +1,40 @@
 {
   "manifest_version": 3,
   "name": "Reddit Auto-Translate PL",
-  "version": "1.0.0",
-  "description": "Dokleja parametr ?tl=pl do adresów www.reddit.com, dzięki czemu Reddit jest automatycznie tłumaczony na język polski.",
+  "version": "1.1.0",
+  "description": "Dokleja ?tl=pl do adresów www.reddit.com (tłumaczenie na polski). Przyciskiem na pasku narzędzi (lewy klik) włączysz/wyłączysz tłumaczenie.",
   "browser_specific_settings": {
     "gecko": {
       "id": "reddit-tl-pl@local",
-      "strict_min_version": "140.0"
+      "strict_min_version": "140.0",
+      "data_collection_permissions": {
+        "required": ["none"]
+      }
+    },
+    "gecko_android": {
+      "strict_min_version": "142.0"
     }
   },
   "permissions": [
     "webRequest",
-    "webRequestBlocking"
+    "webRequestBlocking",
+    "storage"
   ],
   "host_permissions": [
-    "*://www.reddit.com/*"
+    "*://www.reddit.com/r/*"
   ],
   "background": {
     "scripts": ["background.js"]
+  },
+  "action": {
+    "default_title": "Tłumaczenie Reddita – kliknij, aby włączyć/wyłączyć",
+    "default_icon": "icon.svg"
+  },
+  "icons": {
+    "16": "icon.svg",
+    "32": "icon.svg",
+    "48": "icon.svg",
+    "96": "icon.svg",
+    "128": "icon.svg"
   }
 }
