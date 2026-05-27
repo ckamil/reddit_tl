@@ -1,0 +1,22 @@
+{
+  "manifest_version": 3,
+  "name": "Reddit Auto-Translate PL",
+  "version": "1.0.0",
+  "description": "Dokleja parametr ?tl=pl do adresów www.reddit.com, dzięki czemu Reddit jest automatycznie tłumaczony na język polski.",
+  "browser_specific_settings": {
+    "gecko": {
+      "id": "reddit-tl-pl@local",
+      "strict_min_version": "140.0"
+    }
+  },
+  "permissions": [
+    "webRequest",
+    "webRequestBlocking"
+  ],
+  "host_permissions": [
+    "*://www.reddit.com/*"
+  ],
+  "background": {
+    "scripts": ["background.js"]
+  }
+}
